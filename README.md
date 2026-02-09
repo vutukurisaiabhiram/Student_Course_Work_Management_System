@@ -2,6 +2,10 @@
 
 A comprehensive web application for managing student courses, registration, timetables, grades, CGPA, internals, and attendance.
 
+## 🚀 Live Demo
+
+**Deployed on Vercel:** [https://student-course-work-management-system.vercel.app](https://student-course-work-management-system.vercel.app)
+
 ## Features
 
 - 🔐 User Authentication (Login)
