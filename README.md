@@ -4,7 +4,7 @@ A comprehensive web application for managing student courses, registration, time
 
 ## 🚀 Live Demo
 
-**Deployed on Vercel:** [https://student-course-work-management-system.vercel.app](https://student-course-work-management-system.vercel.app)
+**Deployed on Vercel:** [https://student-course-work-management-syst-smoky.vercel.app](https://student-course-work-management-syst-smoky.vercel.app)
 
 ## Features
 
